@@ -1,0 +1,18 @@
+<!-- OPCIÓ POPUP REPÀS - MODIFICACIÓ -->
+<div id="modal-modificacio" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal-card">
+        <h3>Desitja modificar la quantitat enregistrada?</h3>
+        <div class="form-group">
+            <label>EAN</label>
+            <input type="text" id="modal-ean" readonly class="readonly-input" />
+        </div>
+        <div class="form-group">
+            <label for="modal-quantitat">Quantitat (assigna 0 per a anul·lar)</label>
+            <input type="number" id="modal-quantitat" min="0" step="1" />
+        </div>
+        <div class="modal-actions">
+            <button id="btn-modal-guardar" class="btn btn-primary">Guardar</button>
+            <button id="btn-modal-tornar" class="btn btn-secondary">Tornar</button>
+        </div>
+    </div>
+</div>

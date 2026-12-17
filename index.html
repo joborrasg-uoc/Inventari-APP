@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ca">
+<!-- Estructura de les vistes, menu lateral-->
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <link rel="icon" type="image/png" href="/caixa_tancada.png" />
+  <title>Inventariat APP</title>
+</head>
+
+<body>
+  <!-- Barra superior fixa amb botó d'hamburguesa -->
+  <header class="top-bar">
+    <button id="btn-menu" class="icon-btn" aria-label="Obrir menú">☰</button>
+    <span id="header-title" class="header-title">Inventariat APP</span>
+    <span id="badge-status" class="status-badge">Sense inventari</span>
+  </header>
+
+  <!-- Menú lateral -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden"></div>
+  <aside id="side-menu" class="side-menu" aria-hidden="true">
+    <div id="menu-logo-btn" class="menu-logo">
+      <img src="/caixa_tancada.png" alt="Logo Inventariat APP" class="app-logo menu-logo-img" />
+      <h2>Inventariat APP</h2>
+    </div>
+    <nav class="menu-nav">
+      <button class="nav-item active" data-view="view-inici">Inici</button>
+      <button class="nav-item" data-view="view-inventari">Inventari</button>
+      <button class="nav-item" data-view="view-repas">Repàs</button>
+      <button class="nav-item" data-view="view-resum">Resum Inventari</button>
+      <button class="nav-item" data-view="view-enviar">Enviar</button>
+      <button class="nav-item" data-view="view-configuracio">Configuració</button>
+      <button class="nav-item" data-view="view-contacte">Contacte</button>
+    </nav>
+  </aside>
+
+  <!-- Contenidor principal on es carreguen les diferents pantalles de les opcions del menu -->
+  <main id="app-content" class="app-content"></main>
+
+  <!-- Contenidor per al popup modal -->
+  <div id="modal-container"></div>
+
+  <!-- Scripts globals des de public/ -->
+  <script src="/p5.js"></script>
+  <script src="/p5.sound.min.js"></script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

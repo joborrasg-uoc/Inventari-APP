@@ -1,0 +1,28 @@
+<!-- OPCIÓ INVENTARI (Formulari post-escaneig o manual) -->
+<section id="view-inventari" class="view">
+    <div class="card center-card">
+        <div class="card-header-row">
+            <h2>Article</h2>
+            <button id="btn-rescan" class="btn btn-secondary btn-sm">📷 Escanejar</button>
+        </div>
+
+        <form id="form-inventari" novalidate>
+            <div class="form-group-spaced">
+                <label for="input-ean">EAN *</label>
+                <input type="number" id="input-ean" placeholder="Codi de barres" required />
+            </div>
+
+            <div class="form-group-spaced">
+                <label for="input-descripcio">Descripció (opcional)</label>
+                <input type="text" id="input-descripcio" placeholder="Nom o detall del producte" />
+            </div>
+
+            <div class="form-group-spaced">
+                <label for="input-quantitat">Quantitat *</label>
+                <input type="number" id="input-quantitat" min="1" step="1" placeholder="0" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Guardar</button>
+        </form>
+    </div>
+</section>
